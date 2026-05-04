@@ -1,0 +1,6 @@
+benchmark-strict-suite/
+benchmark-strict-round2-suite/
+benchmark-strict-round2-flash-suite/
+benchmark-task-suite/
+perplexity.log
+benchmark-strict-round2-results.json
